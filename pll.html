@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pll.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Pll</title>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="nav-logo"><a href="home_page.html"><img src="random/logo.png" alt="logo"></a></div>
+        <div class="header">
+            <h1 class="heading">3x3 PLL Algorithms</h1>
+        </div>
+        <div class="note"><i class="fa-solid fa-question"></i></div>
+        <div class="info-card" id="infoCard">
+            <h3>Select case</h3>
+            <p>Double click on the name to select the particular cases that you want to practice</p>
+        </div>
+    </div>
+    <p class="info">PLL (Permutation of the Last Layer) solves the cube after OLL. This is the last step of the CFOP method.</p>
+    <div class="algo-table">
+        <table class="table" border="1px">
+            <tr>
+                <th class="table-name">Name</th>
+                <th class="table-case">Case</th>
+                <th class="table-algo">Algorithm</th>
+                <th class="table-grp">group</th>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">H</td>
+                <td class="case"></td>
+                <td class="algo">M2 U M2 U2 M2 U M2</td>
+                <td class="grp">Edges Only</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ua</td>
+                <td class="case" style="background-image: url('pll/ua.png');"></td>
+                <td class="algo">M2 U M U2 M' U M2</td>
+                <td class="grp">Edges Only</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ub</td>
+                <td class="case" style="background-image: url('pll/ub.png');"></td>
+                <td class="algo">M2 U' M U2 M' U' M2</td>
+                <td class="grp">Edges Only</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Z</td>
+                <td class="case" style="background-image: url('pll/z.png');"></td>
+                <td class="algo">M2 U' M2 U' M' U2 M2 U2 M'</td>
+                <td class="grp">Edges Only</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">E</td>
+                <td class="case" style="background-image: url('pll/e.png');"></td>
+                <td class="algo">x R U' R' D R U R' D' R U R' D R U' R' D'</td>
+                <td class="grp">Diagonal Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Na</td>
+                <td class="case" style="background-image: url('pll/na.png');"></td>
+                <td class="algo">R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'</td>
+                <td class="grp">Diagonal Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Nb</td>
+                <td class="case" style="background-image: url('pll/nb.png');"></td>
+                <td class="algo">R' U R U' R' F' U' F R U R' F R' F' R U' R</td>
+                <td class="grp">Diagonal Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">V</td>
+                <td class="case" style="background-image: url('pll/v.png');"></td>
+                <td class="algo">R' U R' U' y R' F' R2 U' R' U R' F R F</td>
+                <td class="grp">Diagonal Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Y</td>
+                <td class="case" style="background-image: url('pll/y.png');"></td>
+                <td class="algo">F R U' R' U' R U R' F' R U R' U' R' F R F'</td>
+                <td class="grp">Diagonal Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Aa</td>
+                <td class="case" style="background-image: url('pll/aa.png');"></td>
+                <td class="algo">x L2 D2 L' U' L D2 L' U L'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ab</td>
+                <td class="case" style="background-image: url('pll/ab.png');"></td>
+                <td class="algo">x' L2 D2 L U L' D2 L U' L</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">F</td>
+                <td class="case" style="background-image: url('pll/f.png');"></td>
+                <td class="algo">R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ga</td>
+                <td class="case" style="background-image: url('pll/ga.png');"></td>
+                <td class="algo">R2 U R' U R' U' R U' R2 U' D R' U R D'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Gb</td>
+                <td class="case" style="background-image: url('pll/gb.png');"></td>
+                <td class="algo">R' U' R U D' R2 U R' U R U' R U' R2 D</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Gc</td>
+                <td class="case" style="background-image: url('pll/gc.png');"></td>
+                <td class="algo">R2 U' R U' R U R' U R2 U D' R U' R' D</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Gd</td>
+                <td class="case" style="background-image: url('pll/gd.png');"></td>
+                <td class="algo">R U R' U' D R2 U' R U' R' U R' U R2 D'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ja</td>
+                <td class="case" style="background-image: url('pll/ja.png');"></td>
+                <td class="algo">x R2 F R F' R U2 r' U r U2</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Jb</td>
+                <td class="case" style="background-image: url('pll/jb.png');"></td>
+                <td class="algo">R U R' F' R U R' U' R' F R2 U' R'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Ra</td>
+                <td class="case" style="background-image: url('pll/ra.png');"></td>
+                <td class="algo">R U' R' U' R U R D R' U' R D' R' U2 R'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">Rb</td>
+                <td class="case" style="background-image: url('pll/rb.png');"></td>
+                <td class="algo">R2 F R U R U' R' F' R U2 R' U2 R</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+            <tr class="caseRow">
+                <td class="name">T</td>
+                <td class="case" style="background-image: url('pll/t.png');"></td>
+                <td class="algo">R U R' U' R' F R2 U' R' U' R U R' F'</td>
+                <td class="grp">Adjacent Corner Swap</td>
+            </tr>
+        </table>
+    </div>
+    <div class="return"><a href="home_page.html"><button class="btn">Home Page</button></a></div>
+    <script src="pll.js"></script>
+</body>
+
+</html>

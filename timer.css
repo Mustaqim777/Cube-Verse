@@ -1,0 +1,141 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f0f4f8;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    color: #ffffff;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: #34495e;
+    padding: 18px;
+    text-align: center;
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+}
+.oll_page{
+    opacity: 0%;
+}
+
+.alogrithms{
+    margin: 50px 0 40px 0;
+    font-size: 2rem;
+    text-align: center;
+    background-color: #ffffff;
+    border: 2px solid black;
+    padding: 15px;
+    max-width: 120vh;
+    position: relative;
+    left: 21%;
+    border-radius: 20px;
+}
+#container{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    height: 350px;
+    gap: 30px;
+}
+.timer{
+    flex-grow: 0.5;
+    border: 2px solid black;
+    border-radius: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+.history{
+    flex-grow: 0.1;
+    border: 2px solid black;
+    width: 120px;
+    overflow: auto;
+    border-radius: 25px;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+.average{
+    flex-grow: 0.1;
+    font-size: 1.2rem;
+    border: 2px solid black;
+    box-shadow:  0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 40px;
+    background-color: #ffffff;
+}
+.table{
+    margin-top: 8px;
+    margin-left: 8px;
+    font-size: 1.7rem;
+    
+}
+.history p{
+    margin-top: 8px;
+    margin-left: 8px;
+    padding: 5px;
+    color: #27ae60;;
+    width: fit-content;
+    border-radius: 2px;
+    cursor:default;
+    display: inline-block;
+    font-size: 1.5rem;
+    user-select: none;
+    cursor: pointer;
+}
+.timer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
+.table-data{
+    padding: 5px;
+    text-align: center;
+}
+.table-data i{
+    color: #2980b9;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+.header3{
+    text-align: center;
+    font-size: 2rem;
+    height: 50px;
+}
+#solves{
+    margin-left: 6rem;
+    margin-top: 10px;
+    font-size: 1.7rem;
+    color: #2c3e50;
+}
+.time{
+    font-size: 4rem;
+    font-weight: bold;
+    color: #000;
+}
+.header3{
+    padding-top: 0.7rem;
+    color: #34495e;
+}
+.table-data{
+    padding-top: 1rem;
+}
+.animation{
+    transform: rotate(180deg);
+}
+#average{
+    margin-left: 6rem;
+    margin-top: 10px;
+    font-size: 1.7rem;
+    color: #2c3e50;
+}

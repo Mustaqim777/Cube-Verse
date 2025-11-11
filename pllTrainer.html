@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="pllTrainer.css">
+    <title>PLL Trainer</title>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <a href="home_page.html"><img src="random/logo.png" alt="logo"></a>
+        </div>
+        <div class="heading">
+            <h1>PLL Trainer</h1>
+        </div>
+        <div class="pll_page">
+            <a href="pll.html">Alogrithms</a>
+        </div>
+    </div>
+    <div class="alogrithms">
+        <p id="algo">L R U2 L R B2 U F2 R2 U B2 U' R2 F2 U' B2 L2 R2</p>
+    </div>
+    <div id="container">
+        <div class="timer"><p class="time">0.00</p></div>
+        <div class="history">
+            <h3 class="header3">Logs</h3><hr>
+        </div>
+        <div class="average">
+            <table class="table">
+                <tr>
+                    <td class="table-data"><i class="fa-solid fa-arrows-rotate" id="icon"></i></td>
+                    <td class="table-data">current</td>
+                    <td class="table-data">best</td>
+                </tr>
+                <tr>
+
+                </tr>
+                <tr>
+                    <td class="table-data">time</td>
+                    <td class="table-data" id="currentTime">-</td>
+                    <td class="table-data" id="bestTime">-</td>
+                </tr>
+            </table>
+            <p id="solves">solves : 0</p>   
+            
+        </div>
+    </div>
+    <script src="pllTrainer.js"></script>
+</body>
+</html>

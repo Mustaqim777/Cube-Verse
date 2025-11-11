@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="register.css">
+  <title>Register</title>
+</head>
+<body>
+  <div class="wrapper">
+    <h1 id="heading">Register</h1>
+    <form id="input-form" action="register.php" method="POST"><br>
+      <input type="text" name="username" placeholder="Username" class="inputBox" required><br>
+      <input type="email" name="email" placeholder="xyz@gmail.com" class="inputBox" required><br>
+      <input type="password" name="password" placeholder="Create password" class="inputBox" id="pass1" required><br>
+      <input type="password" name="confirm_password" placeholder="Confirm password" class="inputBox" id="pass2" required><br>
+      <button id="register" type="submit">Register</button><br>
+      <div class="last">
+        <p>Already have an account? <a href="login_page.html">Login</a></p>
+      </div>
+    </form>
+  </div>
+  <!-- <script src="register.js"></script> -->
+</body>
+</html>

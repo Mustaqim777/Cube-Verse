@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #f9f9f9;
+}
+.heading{
+    text-align: center;
+    text-decoration: underline solid aqua;
+}
+.navbar{
+    background-color: #34495e;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.note{
+    font-size: 2rem;
+    cursor: pointer;
+}
+  .info-card {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #16223a;
+    color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    width: 240px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    display: none;
+    animation: fadeIn 0.2s ease-in-out;
+    z-index: 100;
+  }
+
+
+.info{
+    text-align: center;
+    padding-top: 2rem;
+    font-size: 20px;
+}
+.algo-table{
+    display: flex;
+    margin-top: 60px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.table-name{
+    height: 30px;
+    width: 100px;
+    font-size: 1.2rem;
+}
+.table-case{
+    height: 30px;
+    width: 2.5rem;
+    font-size: 1.2rem;
+}
+.table-algo{
+    height: 30px;
+    width: 360px;
+    font-size: 1.2rem;
+}
+.table-grp{
+    height: 30px;
+    width: 130px;
+    font-size: 1.2rem;
+}
+.name{
+    height: 100px;
+    width: 80px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+.case{
+    background-image: url("pll/h.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.algo{
+    text-align: center;
+    font-size: 1.3rem;
+    user-select: none;
+}
+.grp{
+    font-size: 1.3rem;
+    text-align: center;
+}
+.return{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+.btn {
+    padding: 12px 24px;
+    background-color: #0077ff;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #005dd1;
+}
+.table th, .tabel td{
+    padding:35px;
+}
+
+.selected-case{
+    background-color: yellow;
+}
